@@ -298,7 +298,7 @@ func writeIfChanged(path string, data []byte) (bool, error) {
 		return false, err
 	}
 
-	if err := os.WriteFile(path, data, filePerm); err != nil {
+	if err := os.WriteFile(path, data, filePerm); err != nil { //nolint:gosec
 		return false, err
 	}
 

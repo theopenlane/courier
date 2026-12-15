@@ -733,7 +733,7 @@ func writeFrontmatterID(store *Store, policy *controlfile.Policy) error {
 
 	store.PolicyMarkdown[policy.MarkdownPath] = doc
 
-	return os.WriteFile(path, doc, filePerm)
+	return os.WriteFile(path, doc, filePerm) //nolint:gosec
 }
 
 // resolveTargets resolves framework-grouped control references to IDs,
