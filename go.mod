@@ -21,7 +21,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	github.com/theopenlane/core/common v1.1.1
 	github.com/theopenlane/core/v2 v2.8.4
-	github.com/theopenlane/go-client v0.15.0
+	github.com/theopenlane/go-client v0.17.5
 	github.com/theopenlane/logx v0.1.0
 	github.com/theopenlane/newman v0.5.0
 	github.com/theopenlane/utils v0.7.4
