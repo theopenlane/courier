@@ -25,7 +25,7 @@ require (
 	github.com/theopenlane/logx v0.1.1
 	github.com/theopenlane/newman v0.7.0
 	github.com/theopenlane/utils v0.7.6
-	github.com/vektah/gqlparser/v2 v2.5.64
+	github.com/vektah/gqlparser/v2 v2.5.65
 	gopkg.in/yaml.v3 v3.0.1
 )
 
